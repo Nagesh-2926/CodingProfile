@@ -84,6 +84,11 @@ Shafaet | N/A |
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0191-number-of-1-bits/) | Easy |
+| [0338-counting-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0338-counting-bits/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0338-counting-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0338-counting-bits/) | Easy |
 <!---LeetCode Topics End-->
 | 38 | 349. Intersection of Two Arrays | LeetCode | Hash Table | Easy | Choose a type |
 
