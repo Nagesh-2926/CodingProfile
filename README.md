@@ -86,6 +86,7 @@ Shafaet | N/A |
 | [0067-add-binary](https://github.com/Nagesh-2926/CodingProfile/tree/main/0067-add-binary/) | Medium |
 | [0191-number-of-1-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0191-number-of-1-bits/) | Easy |
 | [0338-counting-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0338-counting-bits/) | Easy |
+| [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Nagesh-2926/CodingProfile/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
