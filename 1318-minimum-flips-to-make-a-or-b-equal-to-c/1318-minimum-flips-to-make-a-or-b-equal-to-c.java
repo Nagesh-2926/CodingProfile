@@ -4,12 +4,12 @@ class Solution {
         int need=Math.max(a,b);
         int max=Math.max(need,c);
         while(max!=0){
-            int x2=a%2;
-            int y2=b%2;
-            int c2=c%2;
-            a=a/2;
-            b=b/2;
-            c=c/2;
+            int x2=a&1;
+            int y2=b&1;
+            int c2=c&1;
+            a>>=1;
+            b>>=1;
+            c>>=1;
             if((x2 | y2)!=c2){
                 if(c2==1) cnt++;
                 if(c2==0){
