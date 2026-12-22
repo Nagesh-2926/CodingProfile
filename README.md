@@ -76,6 +76,14 @@ Shafaet | N/A |
 | ------- | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0191-number-of-1-bits/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0191-number-of-1-bits/) | Easy |
 <!---LeetCode Topics End-->
 | 38 | 349. Intersection of Two Arrays | LeetCode | Hash Table | Easy | Choose a type |
 
