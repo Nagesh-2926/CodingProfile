@@ -85,12 +85,14 @@ Shafaet | N/A |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0190-reverse-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0191-number-of-1-bits/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/Nagesh-2926/CodingProfile/tree/main/0067-add-binary/) | Medium |
 | [0137-single-number-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0137-single-number-ii/) | Medium |
+| [0190-reverse-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/Nagesh-2926/CodingProfile/tree/main/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0338-counting-bits/) | Easy |
