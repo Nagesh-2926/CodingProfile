@@ -97,6 +97,7 @@ Shafaet | N/A |
 | [0268-missing-number](https://github.com/Nagesh-2926/CodingProfile/tree/main/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0338-counting-bits/) | Easy |
 | [0342-power-of-four](https://github.com/Nagesh-2926/CodingProfile/tree/main/0342-power-of-four/) | Easy |
+| [0476-number-complement](https://github.com/Nagesh-2926/CodingProfile/tree/main/0476-number-complement/) | Easy |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Nagesh-2926/CodingProfile/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Nagesh-2926/CodingProfile/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 ## Dynamic Programming
