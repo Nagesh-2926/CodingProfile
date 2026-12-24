@@ -6,10 +6,8 @@ class Solution {
             for(int num : nums){
                 if(((num >> bit) & 1) == 1) cnt++;
             }
-            if(cnt % 3 != 0) res |= (1 << bit);
-
+            if(cnt % 3 != 0)res |= (1 << bit);
         }
-
         return res;
     }
 }
