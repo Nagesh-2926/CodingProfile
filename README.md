@@ -57,6 +57,7 @@ Shafaet | N/A |
 | [0137-single-number-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0137-single-number-ii/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/Nagesh-2926/CodingProfile/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -90,6 +91,7 @@ Shafaet | N/A |
 | [0338-counting-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0338-counting-bits/) | Easy |
 | [0342-power-of-four](https://github.com/Nagesh-2926/CodingProfile/tree/main/0342-power-of-four/) | Easy |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Nagesh-2926/CodingProfile/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/Nagesh-2926/CodingProfile/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
