@@ -55,12 +55,14 @@ Shafaet | N/A |
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0137-single-number-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0137-single-number-ii/) | Medium |
+| [0268-missing-number](https://github.com/Nagesh-2926/CodingProfile/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Nagesh-2926/CodingProfile/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/Nagesh-2926/CodingProfile/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 ## Two Pointers
@@ -71,11 +73,13 @@ Shafaet | N/A |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/Nagesh-2926/CodingProfile/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/Nagesh-2926/CodingProfile/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 ## Divide and Conquer
@@ -88,6 +92,7 @@ Shafaet | N/A |
 | [0067-add-binary](https://github.com/Nagesh-2926/CodingProfile/tree/main/0067-add-binary/) | Medium |
 | [0137-single-number-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0137-single-number-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0191-number-of-1-bits/) | Easy |
+| [0268-missing-number](https://github.com/Nagesh-2926/CodingProfile/tree/main/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0338-counting-bits/) | Easy |
 | [0342-power-of-four](https://github.com/Nagesh-2926/CodingProfile/tree/main/0342-power-of-four/) | Easy |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Nagesh-2926/CodingProfile/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
@@ -100,6 +105,7 @@ Shafaet | N/A |
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/Nagesh-2926/CodingProfile/tree/main/0067-add-binary/) | Medium |
+| [0268-missing-number](https://github.com/Nagesh-2926/CodingProfile/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/Nagesh-2926/CodingProfile/tree/main/0342-power-of-four/) | Easy |
 ## String
 | Problem Name | Difficulty |
