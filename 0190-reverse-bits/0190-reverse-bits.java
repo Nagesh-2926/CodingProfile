@@ -3,7 +3,7 @@ class Solution {
         int i=0;
         int j=31;
         while(i<=j){
-            if((((n >> i) ^ (n >> j)) & 1) != 0) n^=((1<<i) | (1<<j));
+            if(((n>>i) & 1) != ((n>>j) & 1)) n^=((1<<i) | (1<<j));
             i++;
             j--;
         }
