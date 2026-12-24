@@ -88,6 +88,7 @@ Shafaet | N/A |
 | [0137-single-number-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0137-single-number-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0191-number-of-1-bits/) | Easy |
 | [0338-counting-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0338-counting-bits/) | Easy |
+| [0342-power-of-four](https://github.com/Nagesh-2926/CodingProfile/tree/main/0342-power-of-four/) | Easy |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Nagesh-2926/CodingProfile/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -97,6 +98,7 @@ Shafaet | N/A |
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/Nagesh-2926/CodingProfile/tree/main/0067-add-binary/) | Medium |
+| [0342-power-of-four](https://github.com/Nagesh-2926/CodingProfile/tree/main/0342-power-of-four/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -105,6 +107,10 @@ Shafaet | N/A |
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/Nagesh-2926/CodingProfile/tree/main/0067-add-binary/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0342-power-of-four](https://github.com/Nagesh-2926/CodingProfile/tree/main/0342-power-of-four/) | Easy |
 <!---LeetCode Topics End-->
 | 38 | 349. Intersection of Two Arrays | LeetCode | Hash Table | Easy | Choose a type |
 
