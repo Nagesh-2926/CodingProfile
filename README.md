@@ -60,6 +60,7 @@ Shafaet | N/A |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0853-car-fleet](https://github.com/Nagesh-2926/CodingProfile/tree/main/0853-car-fleet/) | Medium |
+| [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Nagesh-2926/CodingProfile/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -73,6 +74,7 @@ Shafaet | N/A |
 | ------- | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -87,6 +89,7 @@ Shafaet | N/A |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0389-find-the-difference](https://github.com/Nagesh-2926/CodingProfile/tree/main/0389-find-the-difference/) | Easy |
 | [0853-car-fleet](https://github.com/Nagesh-2926/CodingProfile/tree/main/0853-car-fleet/) | Medium |
+| [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -139,6 +142,14 @@ Shafaet | N/A |
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0853-car-fleet](https://github.com/Nagesh-2926/CodingProfile/tree/main/0853-car-fleet/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
+## Timsort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 <!---LeetCode Topics End-->
 | 38 | 349. Intersection of Two Arrays | LeetCode | Hash Table | Easy | Choose a type |
 
