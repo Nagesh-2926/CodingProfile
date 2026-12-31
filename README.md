@@ -59,6 +59,7 @@ Shafaet | N/A |
 | [0268-missing-number](https://github.com/Nagesh-2926/CodingProfile/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Nagesh-2926/CodingProfile/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0853-car-fleet](https://github.com/Nagesh-2926/CodingProfile/tree/main/0853-car-fleet/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Nagesh-2926/CodingProfile/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
@@ -88,6 +89,7 @@ Shafaet | N/A |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0389-find-the-difference](https://github.com/Nagesh-2926/CodingProfile/tree/main/0389-find-the-difference/) | Easy |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Nagesh-2926/CodingProfile/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0853-car-fleet](https://github.com/Nagesh-2926/CodingProfile/tree/main/0853-car-fleet/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 ## Divide and Conquer
@@ -145,6 +147,7 @@ Shafaet | N/A |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Nagesh-2926/CodingProfile/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 ## Timsort
 | Problem Name | Difficulty |
