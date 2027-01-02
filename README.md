@@ -61,6 +61,7 @@ Shafaet | N/A |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0406-queue-reconstruction-by-height](https://github.com/Nagesh-2926/CodingProfile/tree/main/0406-queue-reconstruction-by-height/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Nagesh-2926/CodingProfile/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
+| [0646-maximum-length-of-pair-chain](https://github.com/Nagesh-2926/CodingProfile/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0853-car-fleet](https://github.com/Nagesh-2926/CodingProfile/tree/main/0853-car-fleet/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Nagesh-2926/CodingProfile/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
@@ -92,6 +93,7 @@ Shafaet | N/A |
 | [0389-find-the-difference](https://github.com/Nagesh-2926/CodingProfile/tree/main/0389-find-the-difference/) | Easy |
 | [0406-queue-reconstruction-by-height](https://github.com/Nagesh-2926/CodingProfile/tree/main/0406-queue-reconstruction-by-height/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Nagesh-2926/CodingProfile/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
+| [0646-maximum-length-of-pair-chain](https://github.com/Nagesh-2926/CodingProfile/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0853-car-fleet](https://github.com/Nagesh-2926/CodingProfile/tree/main/0853-car-fleet/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 ## Divide and Conquer
@@ -119,6 +121,7 @@ Shafaet | N/A |
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0338-counting-bits](https://github.com/Nagesh-2926/CodingProfile/tree/main/0338-counting-bits/) | Easy |
+| [0646-maximum-length-of-pair-chain](https://github.com/Nagesh-2926/CodingProfile/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -150,6 +153,7 @@ Shafaet | N/A |
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Nagesh-2926/CodingProfile/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
+| [0646-maximum-length-of-pair-chain](https://github.com/Nagesh-2926/CodingProfile/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 ## Timsort
 | Problem Name | Difficulty |
@@ -163,6 +167,10 @@ Shafaet | N/A |
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/Nagesh-2926/CodingProfile/tree/main/0406-queue-reconstruction-by-height/) | Medium |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/Nagesh-2926/CodingProfile/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 <!---LeetCode Topics End-->
 | 38 | 349. Intersection of Two Arrays | LeetCode | Hash Table | Easy | Choose a type |
 
