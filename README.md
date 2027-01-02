@@ -65,6 +65,7 @@ Shafaet | N/A |
 | [0853-car-fleet](https://github.com/Nagesh-2926/CodingProfile/tree/main/0853-car-fleet/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Nagesh-2926/CodingProfile/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Nagesh-2926/CodingProfile/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,6 +74,7 @@ Shafaet | N/A |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0389-find-the-difference](https://github.com/Nagesh-2926/CodingProfile/tree/main/0389-find-the-difference/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/Nagesh-2926/CodingProfile/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Nagesh-2926/CodingProfile/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -97,6 +99,7 @@ Shafaet | N/A |
 | [0646-maximum-length-of-pair-chain](https://github.com/Nagesh-2926/CodingProfile/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0853-car-fleet](https://github.com/Nagesh-2926/CodingProfile/tree/main/0853-car-fleet/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Nagesh-2926/CodingProfile/tree/main/0881-boats-to-save-people/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Nagesh-2926/CodingProfile/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -139,6 +142,7 @@ Shafaet | N/A |
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/Nagesh-2926/CodingProfile/tree/main/0067-add-binary/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Nagesh-2926/CodingProfile/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
