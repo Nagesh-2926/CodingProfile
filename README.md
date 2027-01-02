@@ -72,6 +72,7 @@ Shafaet | N/A |
 | [0349-intersection-of-two-arrays](https://github.com/Nagesh-2926/CodingProfile/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Nagesh-2926/CodingProfile/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0389-find-the-difference](https://github.com/Nagesh-2926/CodingProfile/tree/main/0389-find-the-difference/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nagesh-2926/CodingProfile/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,6 +134,7 @@ Shafaet | N/A |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/Nagesh-2926/CodingProfile/tree/main/0067-add-binary/) | Medium |
 | [0389-find-the-difference](https://github.com/Nagesh-2926/CodingProfile/tree/main/0389-find-the-difference/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nagesh-2926/CodingProfile/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
